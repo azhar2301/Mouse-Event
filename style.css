@@ -1,0 +1,51 @@
+.kontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#myBox{
+    background-color: lightgreen;
+    font-weight: bold;
+    font-size: 4.5rem;
+    display: flex;
+    width: 400px;
+    height: 400px;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+    font-family: verdana;
+    cursor: pointer;
+}
+
+.myButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#myButton{
+    margin-top: 16px;
+    background-color: hsla(195, 53%, 79%, 80%);
+    font-size: 3rem;
+    border: none;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+    border-radius: 16px;
+    padding: 20px;
+    font-family: verdana;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+#myButton:hover{
+    background-color: hsla(196, 43%, 26%, 0.6);
+    transform: scale(1.05);
+}
+
+#myButton:active{
+    background-color: hsla(196, 91%, 46%, 0.6);
+    transform: scale(1);
+}
